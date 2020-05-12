@@ -1,5 +1,5 @@
 ### Current Status
-Just starting. 
+Added basic functionality
 
 # Goal
 Create an app that mimics a toasters control scheme
@@ -16,9 +16,14 @@ Create an app that mimics a toasters control scheme
 * Saving commonly used or "favourite" options
 
 ## ToDo
-* Build basic version
+* Add cancel button to toast making activity
+* Add more details, images, colour, etc.
 * Create varying Toast images
 
 ## Completed
-* Created repo and local directory // May 11
-* Created initial Toast image // May 11
+* Created repo and local directory // May 11, 2020
+* Created initial Toast image // May 11, 2020
+* Slider to choose cook time // May 12, 2020
+* Toast making activity // May 12, 2020
+* Countdown timer // May 12, 2020
+* Pop up alert  // May 12, 2020
