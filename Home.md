@@ -16,7 +16,6 @@ Create an app that mimics a toasters control scheme
 * Saving commonly used or "favourite" options
 
 ## ToDo
-* Add cancel button to toast making activity
 * Add more details, images, colour, etc.
 * Create varying Toast images
 
@@ -27,3 +26,5 @@ Create an app that mimics a toasters control scheme
 * Toast making activity // May 12, 2020
 * Countdown timer // May 12, 2020
 * Pop up alert  // May 12, 2020
+* Cancel button // May 14, 2020
+* 'Already popped' alert // May 14, 2020
