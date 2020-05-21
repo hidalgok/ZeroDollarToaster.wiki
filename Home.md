@@ -1,5 +1,5 @@
 ### Current Status
-Added basic functionality
+Making it look pretty
 
 # Goal
 Create an app that mimics a toasters control scheme
@@ -28,3 +28,4 @@ Create an app that mimics a toasters control scheme
 * Pop up alert  // May 12, 2020
 * Cancel button // May 14, 2020
 * 'Already popped' alert // May 14, 2020
+* Seek Bar Gradient // May 21, 2020
